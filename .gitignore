@@ -1,0 +1,8 @@
+/target/
+/.build-cache/
+/data/
+/.idea/
+*.iml
+/runs/
+__pycache__/
+*.jfr
